@@ -22,7 +22,12 @@ milestones, a veto window, a stream) — instead of direct, unconditional
 payment?
 
 A `settlement` entry answers that at discovery time, before any deal is
-opened:
+opened. This is not hypothetical: Timotheia's own registration file
+(`https://api.timotheia.com/.well-known/agent-registration.json`, checked
+2026-12-23) lists 22 services (MCP, A2A, web, OpenAPI, blocks, recipes,
+...) and none of them is named `settlement`, so a consumer scanning
+service names cannot tell from the file alone that conditional settlement
+is the product.
 
 ```json
 {
